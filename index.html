@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRATIK // Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top scanner line -->
+    <div class="scanner"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">K.I.T.T</div>
+        <nav class="sidebar-nav">
+            <a href="#hero" class="nav-dot active" title="Hero" onclick="scrollTo('#hero', this)"></a>
+            <a href="#about" class="nav-dot" title="About" onclick="scrollTo('#about', this)"></a>
+            <a href="#projects" class="nav-dot" title="Projects" onclick="scrollTo('#projects', this)"></a>
+            <a href="#skills" class="nav-dot" title="Skills" onclick="scrollTo('#skills', this)"></a>
+            <a href="#contact" class="nav-dot" title="Contact" onclick="scrollTo('#contact', this)"></a>
+        </nav>
+        <div class="sidebar-index">2026</div>
+    </aside>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Hero -->
+        <section id="hero">
+            <div class="hero-bg-text">SHIMPI</div>
+            <div class="hero-content">
+                <div class="section-label">// Operator Profile</div>
+
+                <!-- KITT LED strip -->
+                <div class="kitt-strip" id="kittStrip">
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led on"></div>
+                    <div class="kitt-led on"></div>
+                    <div class="kitt-led on"></div>
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led"></div>
+                    <div class="kitt-led"></div>
+                </div>
+
+                <h1 class="hero-name">
+                    PRATIK
+                    <span class="accent">SHIMPI.</span>
+                </h1>
+
+                <div class="hero-role">Full-Stack Developer &nbsp;·&nbsp; LECTURER &nbsp;·&nbsp; Problem Solver
+                </div>
+
+                <p class="hero-bio">
+                    I design and build clean, performant digital experiences where design meets engineering.
+                    For the past two years, I’ve also been teaching Web Design & Development, React.js, Angular, and
+                    MongoDB, helping students build strong foundations in modern web technologies.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <button class="btn btn-ghost">Download CV</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <div class="section-label">// System Overview</div>
+            <div class="h-rule">
+                <div class="h-rule-title">ABOUT</div>
+                <div class="h-rule-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div>
+                    <p class="about-text">
+                       I design and build clean, performant digital experiences where design meets engineering. My work focuses on creating web systems that are fast, intentional, and built to last.
+                    </p>
+                    <p class="about-text">
+                       Alongside my work as a web designer, I have been working as a lecturer for the past two years, teaching Web Design & Development, React.js, Angular, and MongoDB, helping students build strong foundations in modern web technologies and practical development workflows.
+                    </p>
+                </div>
+                <div class="specs-list">
+                    <div class="spec-row">
+                        <span class="spec-key">DESIGNATION</span>
+                        <span class="spec-val">Pratik S. Shimpi</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">SPECIALIZATION</span>
+                        <span class="spec-val">Full-Stack Development / Lecturer</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">YEARS ACTIVE</span>
+                        <span class="spec-val">3 Years</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">MISSIONS COMPLETE</span>
+                        <span class="spec-val">4</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">CURRENT STATUS</span>
+                        <span class="spec-val" style="color: var(--red)">Available</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">LOCATION</span>
+                        <span class="spec-val">Navsari, Gujarat</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <div class="section-label">// Mission Files</div>
+            <div class="h-rule">
+                <div class="h-rule-title">PROJECTS</div>
+                <div class="h-rule-line"></div>
+            </div>
+
+            <div class="projects-list">
+                <div class="project-row">
+                    <div class="project-num">001</div>
+                    <div class="project-title">React Digital Clock</div>
+                    <div class="project-desc">For learning purposes, i developed a Digital Clock project using ReactJs.
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">ReactJs</span><span class="tag">Tailwindcss</span>
+                    </div>
+                </div>
+                <div class="project-row">
+                    <div class="project-num">002</div>
+                    <div class="project-title">Movies Detail Shower</div>
+                    <div class="project-desc">To test my knowledge on DOM manipulation, i tried to make a Movies info
+                        showcase website using the basic HTML, CSS and JS and data from TMDB in the form of JSON</div>
+                    <div class="project-tags">
+                        <span class="tag">html CSS JS</span><span class="tag">JSON</span><span class="tag">TMDB</span>
+                    </div>
+                </div>
+                <div class="project-row">
+                    <div class="project-num">003</div>
+                    <div class="project-title">Miniature Virtual Piano</div>
+                    <div class="project-desc"> It was a great learning on the audio control and using it I tried my best
+                        to make a virtual piano. Miniaturized but cool.</div>
+                    <div class="project-tags">
+                        <span class="tag">html css js</span><span class="tag">DOM</span><span class="tag">JSON</span>
+                    </div>
+                </div>
+                <div class="project-row">
+                    <div class="project-num">004</div>
+                    <div class="project-title">TrueCrime Docs</div>
+                    <div class="project-desc">I was once obsessesd with the true crime documentaries. This project was a
+                        reflection of the obsession of true crime docs. still it is incomplete, but ongoing...</div>
+                    <div class="project-tags">
+                        <span class="tag">ReactJs</span><span class="tag">Tailwindcss</span>
+                    </div>
+                </div>
+                <div class="project-row">
+                    <div class="project-num">005</div>
+                    <div class="project-title">Knight Wall Protocol</div>
+                    <div class="project-desc">This project was my first ever attempt to take web designing seriosuly. I
+                        tried to mix web designing concepts and my photoshop editing content in this perticular project.
+                        as if it is my Portfolio.</div>
+                    <div class="project-tags">
+                        <span class="tag">html</span><span class="tag">css</span><span class="tag">javascript</span>
+                    </div>
+                </div>
+                <div class="project-row">
+                    <div class="project-num">006</div>
+                    <div class="project-title">Pinterest Style Web</div>
+                    <div class="project-desc">Pinterest is the one website i look very often for design inspirations or
+                        just to get aware of trends. I loved their treatment to the images, and how they present the
+                        images on the page. so i tried to recreate that same masonry layout in this project.</div>
+                    <div class="project-tags">
+                        <span class="tag">html</span><span class="tag">css</span><span class="tag">javascript</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <div class="section-label">// Onboard Systems</div>
+            <div class="h-rule">
+                <div class="h-rule-title">SKILLS</div>
+                <div class="h-rule-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-cell">
+                    <div class="skill-name">FRONT-END</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:85%"></div>
+                    </div>
+                    <div class="skill-pct">ReactJs · Tailwindcss · CSS · HTML — 85%</div>
+                </div>
+
+                <div class="skill-cell">
+                    <div class="skill-name">BACK-END</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:75%"></div>
+                    </div>
+                    <div class="skill-pct">Node ·php ·.Net — 75%</div>
+                </div>
+
+                <div class="skill-cell">
+                    <div class="skill-name">DATABASES</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:70%"></div>
+                    </div>
+                    <div class="skill-pct">MongoDB • phpMyAdmin • MS SQL Server — 70%</div>
+                </div>
+
+                <div class="skill-cell">
+                    <div class="skill-name">UI / UX</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:70%"></div>
+                    </div>
+                    <div class="skill-pct">Figma ·— 70%</div>
+                </div>
+
+                <div class="skill-cell">
+                    <div class="skill-name">SYSTEM DESIGN</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:40%"></div>
+                    </div>
+                    <div class="skill-pct">Architecture · APIs · Scale — 40%</div>
+                </div>
+                <div class="skill-cell">
+                    <div id="notif" class="skill-name">Things are in progress...</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:50%; background-color:orangered;opacity: 0.4;"></div>
+                    </div>
+                    <div class="skill-pct">learning and practice — 50%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <div class="section-label">// Open Channel</div>
+            <div class="h-rule">
+                <div class="h-rule-title">CONTACT</div>
+                <div class="h-rule-line"></div>
+            </div>
+
+            <div class="contact-layout">
+                <div>
+                    <p class="contact-text">
+                        Available for new missions. Whether it's a full product build or a quick consult —
+                        open a channel and I'll respond within 24 hours.
+                    </p>
+                    <div class="contact-links">
+                        <div class="contact-link">
+                            <div>
+                                <div class="contact-link-label">EMAIL</div>
+                                <div>learnwithpratik@gmail.com</div>
+                            </div>
+                            <div class="contact-link-arrow">→</div>
+                        </div>
+                        <div class="contact-link">
+                            <div>
+                                <div class="contact-link-label">GITHUB</div>
+                                <div><a href="https://github.com/learnwithpratik"
+                                        target="_blank">github.com/learnwithpratik</a></div>
+                            </div>
+                            <div class="contact-link-arrow">→</div>
+                        </div>
+                        <div class="contact-link">
+                            <div>
+                                <div class="contact-link-label">LINKEDIN</div>
+                                <div><a href="https://www.linkedin.com/in/pratik-shimpi-a0b940380"
+                                        target="_blank">linkedin.com/in/pratik-shimpi-a0b940380</a></div>
+                            </div>
+                            <div class="contact-link-arrow">→</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <div class="form-field">
+                        <label class="form-label">// Identify</label>
+                        <input class="form-input" type="text" placeholder="Your name">
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label">// Channel</label>
+                        <input class="form-input" type="email" placeholder="your@email.com">
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label">// Transmission</label>
+                        <textarea class="form-textarea" placeholder="Your message..."></textarea>
+                    </div>
+                    <button class="btn btn-primary" style="align-self: flex-start;">Send Transmission</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div>© 2026 PRATIK SHIMPI — <span class="footer-red">KNIGHT INDUSTRIES</span></div>
+            <div>SYSTEM: <span class="footer-red">ONLINE</span> // K.I.T.T. v2.0</div>
+        </footer>
+
+    </main>
+
+    <!-- Status bar -->
+    <div class="status-bar">
+        <div class="status-item"><span class="status-dot"></span> ONLINE</div>
+        <div class="status-item">MODE: <span>NORMAL CRUISE</span></div>
+        <div class="status-item">SPEED: <span>MAXIMUM</span></div>
+        <div class="status-item" style="margin-left: auto;">2026.03.01 // FLG</div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
